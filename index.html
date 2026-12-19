@@ -1,0 +1,29 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiker | Portfolio</title>
+<style>
+body{margin:0 auto;max-width:800px;padding:24px;font:18px/1.6 system-ui;background:#14163a;color:#eef0ff}
+h1{font-size:2.8rem;line-height:1.1}
+span{color:#ffb000}
+details{background:#ffb000;color:#14163a;padding:18px;border-radius:16px;margin:12px 0}
+summary{font-weight:bold}
+a{display:inline-block;background:#4b5cf0;color:#fff;padding:12px 24px;border-radius:30px;text-decoration:none}
+input{width:100%}
+</style>
+<h1>Hello, I’m Fiker.<br><span id="role">UI/UX Designer</span></h1>
+<h2>What I do</h2>
+<details><summary>Web development</summary>Websites for phones and computers.</details>
+<details><summary>UI/UX design</summary>Easy-to-use app screens.</details>
+<details><summary>Graphic design</summary>Logos and posters.</details>
+<h2>My journey</h2>
+<input type="range" min="0" max="2" value="2" oninput="story.textContent=s[this.value]">
+<p id="story">2026: Open to new projects.</p>
+<h2>Let’s work together</h2>
+<a href="mailto:endafiker602@gmail.com">Email me</a>
+<script>
+const s=["2024: Started learning.","2025: Built my first projects.","2026: Open to new projects."];
+const r=["UI/UX Designer","Web Developer","Graphic Designer"];
+let i=0;
+setInterval(()=>role.textContent=r[++i%3],2500);
+  </script>
